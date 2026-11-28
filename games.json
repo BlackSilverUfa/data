@@ -5895,7 +5895,6 @@
         { "name": "Thank You Bus Driver", "start": "1:04:06" },
         { "name": "Warhammer 40,000: Boltgun 2", "start": "1:40:08" }
       ] },
-      { "name": "True Fear: Forsaken Souls - Part 2", "twitch": "2903187604", "start": "31:38" },
       { "twitch": "2910395040", "subrefs": [
         { "name": "Hey, Don't Look at Me (демо)", "start": "2:25:01" },
         { "name": "Incident Reports: Millers Residence (демо)", "start": "4:15:29" },
@@ -12575,7 +12574,7 @@
     ]
   },
   {
-    "name": "True Fear: Forsaken Souls Part 1",
+    "name": "True Fear: Forsaken Souls - Part 1",
     "category": "finished",
     "id": "true-fear-fs1",
     "streams": [
@@ -13929,6 +13928,15 @@
       { "name": "7", "twitch": "2939214988", "start": "13:53" },
       { "name": "8", "twitch": "2940230131", "start": "11:37" },
       { "name": "9", "twitch": "2942122921", "start": "13:57" }
+    ]
+  },
+  {
+    "name": "True Fear: Forsaken Souls - Part 2",
+    "category": "ongoing",
+    "id": "true-fear-fs2",
+    "streams": [
+      { "name": "1", "twitch": "2903187604", "start": "31:38" },
+      { "name": "2", "twitch": "2943218930", "start": "48:46" }
     ]
   }
 ]
