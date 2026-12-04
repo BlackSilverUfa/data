@@ -13733,7 +13733,7 @@
   },
   {
     "name": "The Blood of Dawnwalker",
-    "category": "ongoing",
+    "category": "abandoned",
     "id": "dawnwalker",
     "streams": [
       { "name": "1", "twitch": "2864035028", "start": "12:37" },
@@ -13938,7 +13938,8 @@
       { "name": "9", "twitch": "2942122921", "start": "13:57" },
       { "name": "10", "twitch": "2945139117", "start": "9:22" },
       { "name": "11", "twitch": "2946042196,2946138480", "start": "11:18" },
-      { "name": "12", "twitch": "2946976756", "start": "12:39" }
+      { "name": "12", "twitch": "2946976756", "start": "12:39" },
+      { "name": "13", "twitch": "2948782353", "start": "1:44:56" }
     ]
   },
   {
