@@ -5907,6 +5907,11 @@
         { "name": "Flick", "start": "2:50:44" },
         { "name": "DreadWood", "start": "3:04:00" },
         { "name": "Netherwake", "start": "4:14:01" }
+      ] },
+      { "twitch": "2950991463,2951137650", "subrefs": [
+        { "name": "Liminoid", "start": "39:25" },
+        { "name": "Eight Legs, Seven Nights", "start": "2:38:10" },
+        { "name": "Merry Nightmares", "start": "4:30:22" }
       ] }
     ]
   },
@@ -6664,7 +6669,11 @@
       ] },
       { "name": "Playable Archive", "twitch": "2912958277", "start": "4:25:44" },
       { "name": "Waterline", "twitch": "2930442944", "start": "5:30:16" },
-      { "name": "Last Bake", "twitch": "2944266912", "start": "1:27:52" }
+      { "name": "Last Bake", "twitch": "2944266912", "start": "1:27:52" },
+      { "twitch": "2950991463,2951137650", "subrefs": [
+        { "name": "Alone at School: Christmas", "start": "1:33:44" },
+        { "name": "Still With Me", "start": "4:02:11" }
+      ] }
     ]
   },
   {
@@ -11686,7 +11695,8 @@
       { "name": "45", "twitch": "2910395040" },
       { "name": "46", "twitch": "2929562857" },
       { "name": "47", "twitch": "2930442944" },
-      { "name": "48", "twitch": "2944266912" }
+      { "name": "48", "twitch": "2944266912" },
+      { "name": "49", "twitch": "2950991463,2951137650" }
     ]
   },
   {
