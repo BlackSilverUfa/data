@@ -5912,6 +5912,12 @@
         { "name": "Liminoid", "start": "39:25" },
         { "name": "Eight Legs, Seven Nights", "start": "2:38:10" },
         { "name": "Merry Nightmares", "start": "4:30:22" }
+      ] },
+      { "twitch": "2952811753", "subrefs": [
+        { "name": "Quadrillion Carrots", "start": "24:21" },
+        { "name": "Guns of Eschaton", "start": "2:21:49" },
+        { "name": "Quadrillion Carrots (продолжение)", "start": "2:57:12", "hidden": true },
+        { "name": "Guns of Eschaton (продолжение)", "start": "3:52:00", "hidden": true }
       ] }
     ]
   },
