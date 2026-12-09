@@ -5914,10 +5914,13 @@
         { "name": "Merry Nightmares", "start": "4:30:22" }
       ] },
       { "twitch": "2952811753", "subrefs": [
-        { "name": "Quadrillion Carrots", "start": "24:21" },
         { "name": "Guns of Eschaton", "start": "2:21:49" },
         { "name": "Quadrillion Carrots (продолжение)", "start": "2:57:12", "hidden": true },
         { "name": "Guns of Eschaton (продолжение)", "start": "3:52:00", "hidden": true }
+      ] },
+      { "twitch": "2953728974,2953862293", "subrefs": [
+        { "name": "Mik", "start": "3:01:29" },
+        { "name": "Queen's Domain", "start": "4:06:18" }
       ] }
     ]
   },
@@ -13965,6 +13968,15 @@
     "streams": [
       { "name": "1", "twitch": "2903187604", "start": "31:38" },
       { "name": "2", "twitch": "2943218930", "start": "48:46" }
+    ]
+  },
+  {
+    "name": "Quadrillion Carrots",
+    "category": "ongoing",
+    "id": "qcarrots",
+    "streams": [
+      { "name": "1", "twitch": "2952811753", "start": "24:21" },
+      { "name": "2", "twitch": "2953728974,2953862293", "start": "46:14" }
     ]
   }
 ]
