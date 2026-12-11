@@ -2035,7 +2035,8 @@
       { "name": "2022 (обзор)", "twitch": "1674396025", "start": "26:07" },
       { "name": "2023 (обзор)", "twitch": "1999409596", "start": "41:43" },
       { "name": "2024 (обзор)", "twitch": "2325599811", "start": "25:05" },
-      { "name": "2025 (обзор)", "twitch": "2641844239", "start": "23:35" }
+      { "name": "2025 (обзор)", "twitch": "2641844239", "start": "23:35" },
+      { "name": "2026 (обзор)", "twitch": "2955551385", "start": "30:26" }
     ]
   },
   {
@@ -13772,7 +13773,7 @@
   },
   {
     "name": "Kindawn: The Parish Remembers",
-    "category": "ongoing",
+    "category": "abandoned",
     "id": "kindawn",
     "streams": [
       { "name": "Демо", "twitch": "2839644239,2839724229", "start": "2:22:33" },
