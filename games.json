@@ -13974,11 +13974,12 @@
   },
   {
     "name": "Quadrillion Carrots",
-    "category": "ongoing",
+    "category": "finished",
     "id": "qcarrots",
     "streams": [
       { "name": "1", "twitch": "2952811753", "start": "24:21" },
-      { "name": "2", "twitch": "2953728974,2953862293", "start": "46:14" }
+      { "name": "2", "twitch": "2953728974,2953862293", "start": "46:14" },
+      { "name": "3", "twitch": "2956597588", "start": "19:59" }
     ]
   }
 ]
