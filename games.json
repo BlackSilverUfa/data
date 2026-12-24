@@ -5929,7 +5929,11 @@
         { "name": "The Last Keeper", "start": "3:35:15" },
         { "name": "Not My Dad", "start": "4:46:09" }
       ] },
-      { "name": "Deliverance", "twitch": "2966720944", "start": "4:23:15" }
+      { "name": "Deliverance", "twitch": "2966720944", "start": "4:23:15" },
+      { "twitch": "2967643168", "subrefs": [
+        { "name": "Feierabend", "start": "28:31" },
+        { "name": "Discharge Pending", "start": "3:14:36" }
+      ] }
     ]
   },
   {
@@ -6698,7 +6702,11 @@
         { "name": "The War of the Worlds: Siberia (демо)", "start": "34:40" },
         { "name": "Exodus (демо)", "start": "1:52:45" }
       ] },
-      { "name": "Fear Not: Christmas Night", "twitch": "2966720944", "start": "1:44:17" }
+      { "name": "Fear Not: Christmas Night", "twitch": "2966720944", "start": "1:44:17" },
+      { "twitch": "2967643168", "subrefs": [
+        { "name": "Santa's Escape", "start": "1:57:20" },
+        { "name": "The Last Elevator", "start": "3:06:38" }
+      ] }
     ]
   },
   {
@@ -11723,7 +11731,8 @@
       { "name": "48", "twitch": "2944266912" },
       { "name": "49", "twitch": "2950991463,2951137650" },
       { "name": "50", "twitch": "2957553652" },
-      { "name": "51", "twitch": "2966720944" }
+      { "name": "51", "twitch": "2966720944" },
+      { "name": "52", "twitch": "2967643168" }
     ]
   },
   {
