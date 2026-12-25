@@ -5929,11 +5929,7 @@
         { "name": "The Last Keeper", "start": "3:35:15" },
         { "name": "Not My Dad", "start": "4:46:09" }
       ] },
-      { "name": "Deliverance", "twitch": "2966720944", "start": "4:23:15" },
-      { "twitch": "2967643168", "subrefs": [
-        { "name": "Feierabend", "start": "28:31" },
-        { "name": "Discharge Pending", "start": "3:14:36" }
-      ] }
+      { "name": "Deliverance", "twitch": "2966720944", "start": "4:23:15" }
     ]
   },
   {
@@ -14017,6 +14013,24 @@
     "streams": [
       { "name": "Демо 1", "twitch": "2692371042", "start": "3:17:35" },
       { "name": "Демо 2", "twitch": "2966720944", "start": "3:22:55" }
+    ]
+  },
+  {
+    "name": "Feierabend",
+    "category": "ongoing",
+    "id": "feierabend",
+    "streams": [
+      { "name": "1", "twitch": "2967643168", "start": "28:31" },
+      { "name": "2", "twitch": "2968417259", "start": "38:53" }
+    ]
+  },
+  {
+    "name": "Discharge Pending",
+    "category": "finished",
+    "id": "discharge-pending",
+    "streams": [
+      { "name": "1", "twitch": "2967643168", "start": "3:14:36" },
+      { "name": "2", "twitch": "2968417259", "start": "3:25:20" }
     ]
   }
 ]
