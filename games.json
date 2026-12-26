@@ -13989,11 +13989,12 @@
   },
   {
     "name": "True Fear: Forsaken Souls - Part 2",
-    "category": "ongoing",
+    "category": "finished",
     "id": "true-fear-fs2",
     "streams": [
       { "name": "1", "twitch": "2903187604", "start": "31:38" },
-      { "name": "2", "twitch": "2943218930", "start": "48:46" }
+      { "name": "2", "twitch": "2943218930", "start": "48:46" },
+      { "name": "3", "twitch": "2969264448", "start": "10:52" }
     ]
   },
   {
