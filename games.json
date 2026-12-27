@@ -3088,10 +3088,7 @@
         { "name": "Hell of Verdun (демо)", "start": "4:55:51" },
         { "name": "The Black Within (демо)", "start": "5:11:30" }
       ] },
-      { "twitch": "1954044542", "subrefs": [
-        { "name": "Tatari: The Arrival (демо)", "start": "35:51" },
-        { "name": "CHORDOSIS: Episode 1", "start": "1:23:58" }
-      ] },
+      { "name": "Tatari: The Arrival (демо)", "twitch": "1954044542", "start": "35:51" },
       { "name": "TELEFORUM", "twitch": "1957481459", "start": "3:50:38" },
       { "name": "Suspicious Person Information", "twitch": "1970199475", "start": "2:48:16" },
       { "twitch": "1971837037", "subrefs": [
@@ -13823,7 +13820,7 @@
   },
   {
     "name": "Rehaunted",
-    "category": "ongoing",
+    "category": "abandoned",
     "id": "rehaunted",
     "streams": [
       { "name": "Демо", "twitch": "2875653512,2875679207", "start": "2:10:38" },
@@ -14032,6 +14029,15 @@
     "streams": [
       { "name": "1", "twitch": "2967643168", "start": "3:14:36" },
       { "name": "2", "twitch": "2968417259", "start": "3:25:20" }
+    ]
+  },
+  {
+    "name": "Chordosis",
+    "category": "ongoing",
+    "id": "chordosis",
+    "streams": [
+      { "name": "Демо", "twitch": "1954044542", "start": "1:23:58" },
+      { "name": "1", "twitch": "2970201758", "start": "53:53" }
     ]
   }
 ]
